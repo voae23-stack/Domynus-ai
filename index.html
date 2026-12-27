@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#100d1c"><link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css"><title>DOMYNUS AI</title>
+</head>
+<body>
+<header><div class="mark">D</div><div><h1>DOMYNUS AI</h1><p>Il tuo assistente personale</p></div><button id="settings" aria-label="Impostazioni">⚙</button></header>
+<main><section class="welcome"><h2>Benvenuto.</h2><p>Un passo alla volta. Da qui comincia DOMYNUS.</p></section>
+<div id="chat" class="chat" aria-live="polite"></div>
+<form id="composer"><textarea id="message" rows="2" placeholder="Scrivi un messaggio..."></textarea><button type="submit">Invia ➤</button></form>
+<div class="tools"><button id="voice">🔊 Leggi ultima risposta</button><button id="dictate">🎙 Dettatura</button><button id="export">⇩ Esporta memoria</button></div>
+<section class="memory"><h3>Memoria locale</h3><p id="memoryCount">0 messaggi salvati su questo dispositivo</p><button id="clear">Cancella conversazione</button></section>
+</main><footer>Prototipo dimostrativo · I dati restano nel browser di questo dispositivo.</footer>
+<script src="app.js"></script>
+</body></html>
